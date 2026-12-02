@@ -7,6 +7,7 @@ public enum ErrorCode {
     FORBIDDEN("AUTH_403", "没有访问权限", 403),
     NOT_FOUND("COMMON_404", "请求的资源不存在", 404),
     CONFLICT("COMMON_409", "请求与当前资源状态冲突", 409),
+    SCHEDULE_CONFLICTS("SCHEDULE_409_CONFLICTS", "课表存在待解决的排课冲突", 409),
     INTERNAL_ERROR("COMMON_500", "系统内部错误", 500);
 
     private final String code;
